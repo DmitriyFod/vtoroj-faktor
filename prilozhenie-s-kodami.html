@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Приложение-аутентификатор TOTP: как настроить</title>
+<meta name="description" content="Как работают шестизначные коды без интернета, как подключить приложение-аутентификатор, что делать с секретом и почему код не подходит.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://dmitriyfod.github.io/vtoroj-faktor/prilozhenie-s-kodami">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Приложение-аутентификатор TOTP: как настроить">
+<meta property="og:description" content="Как работают шестизначные коды без интернета, как подключить приложение-аутентификатор, что делать с секретом и почему код не подходит.">
+<meta property="og:url" content="https://dmitriyfod.github.io/vtoroj-faktor/prilozhenie-s-kodami">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Приложение с одноразовыми кодами: как работает и как настроить", "description": "Как работают шестизначные коды без интернета, как подключить приложение-аутентификатор, что делать с секретом и почему код не подходит.", "inLanguage": "ru", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "mainEntityOfPage": "https://dmitriyfod.github.io/vtoroj-faktor/prilozhenie-s-kodami", "author": {"@type": "Organization", "name": "Mamba VPN"}, "publisher": {"@type": "Organization", "name": "Mamba VPN"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Держать коды в менеджере паролей безопасно?", "acceptedAnswer": {"@type": "Answer", "text": "Удобно, но пароль и код окажутся в одном месте. Для почты и самого менеджера лучше отдельное приложение. Как устроены такие программы, рассказано в обзоре менеджеров паролей."}}, {"@type": "Question", "name": "Можно ли поставить коды на два телефона?", "acceptedAnswer": {"@type": "Answer", "text": "Да, отсканируйте один и тот же QR-код обоими. Получится запасной ключ."}}]}]}</script>
+</head>
+<body class="board">
+<a class="skip" href="#m">К содержанию</a>
+<header class="site"><a class="brand" href="./">Второй фактор</a><p class="tag">Двухфакторная защита: какой способ выбрать и как не потерять доступ</p><nav class="menu" aria-label="Разделы"><a href="./">Главная</a><a href="./prilozhenie-s-kodami" aria-current=page>Приложение с кодами</a><a href="./gosuslugi">Госуслуги</a><a href="./rezervnye-kody">Резервные коды</a><a href="./kody-i-moshenniki">Коды и мошенники</a></nav></header>
+<main id="m"><div class="hero"><div class="ht"><h1>Приложение с одноразовыми кодами: как работает и как настроить</h1><p class="meta">Обновлено 25 декабря 2026</p></div></div><div class="grid"><article><div class="answer"><b>Коротко</b><p>Приложение и сервис один раз обмениваются секретом через QR-код. Дальше оба вычисляют одинаковый код из секрета и текущего времени, обычно каждые 30 секунд. Интернет и сотовая связь для этого не нужны.</p></div>
+<h2 id="r1">Как подключить</h2>
+<ol><li>Установите приложение-аутентификатор из официального магазина.</li><li>В настройках безопасности сервиса выберите «Приложение для кодов» или «Аутентификатор».</li><li>Отсканируйте QR-код.</li><li>Введите показанный код для проверки.</li><li>Сразу сохраните резервные коды.</li><li>Не закрывайте страницу с QR-кодом, пока не добавите второе устройство или не запишете секрет.</li></ol>
+<h2 id="r2">Как выбрать приложение</h2>
+<div class="tw" tabindex="0"><table><thead><tr><th scope="col">Вопрос</th><th scope="col">Зачем</th></tr></thead><tbody><tr><td>Есть ли резервная копия?</td><td>чтобы пережить потерю телефона</td></tr><tr><td>Зашифрована ли копия паролем?</td><td>чтобы коды не утекли вместе с облаком</td></tr><tr><td>Есть ли экспорт?</td><td>чтобы перейти на другое приложение</td></tr><tr><td>Можно ли закрыть отпечатком?</td><td>чтобы коды не увидели на разблокированном телефоне</td></tr></tbody></table></div>
+<h2 id="r3">Код не подходит</h2>
+<ul><li><strong>Сбилось время.</strong> Включите автоматическую дату и время: это самая частая причина.</li><li><strong>Код устарел.</strong> Дождитесь следующего, если осталось меньше пяти секунд.</li><li><strong>Не та запись.</strong> После переподключения в списке остаётся старая, удалите её.</li></ul>
+<aside class="note"><p>QR-код — и есть секрет. Скриншот в галерее, которая уходит в облако, сводит защиту на нет.</p></aside>
+<h2 id="r4">Частые вопросы</h2><div class="faq"><details><summary>Держать коды в менеджере паролей безопасно?</summary><p>Удобно, но пароль и код окажутся в одном месте. Для почты и самого менеджера лучше отдельное приложение. Как устроены такие программы, рассказано <a href="https://chtosinternetom.com/menedzher-parolej/">в обзоре менеджеров паролей</a>.</p></details><details><summary>Можно ли поставить коды на два телефона?</summary><p>Да, отсканируйте один и тот же QR-код обоими. Получится запасной ключ.</p></details></div></article><nav class="toc" aria-label="Содержание"><b>На странице</b><a href="#r1">Как подключить</a><a href="#r2">Как выбрать приложение</a><a href="#r3">Код не подходит</a><a href="#r4">Частые вопросы</a></nav></div><section class="more"><h2>Читайте дальше</h2><div class="cards"><a href="./gosuslugi"><b>Госуслуги</b><span>Какие способы подтверждения входа есть на Госуслугах, где их поменять, как подключить приложение с кодами и что приготовить перед поездкой.</span></a><a href="./rezervnye-kody"><b>Резервные коды</b><span>Зачем нужны резервные коды, где их хранить, как перенести второй фактор на новый телефон и что делать, если старый уже потерян.</span></a><a href="./kody-i-moshenniki"><b>Коды и мошенники</b><span>Семь схем, в которых выманивают код из СМС или приложения, фразы, по которым их можно узнать, и что делать, если код уже назвали.</span></a></div></section></main>
+<footer class="site-foot"><p>Сайт ведёт команда проекта Mamba VPN. «Что с интернетом», куда ведут некоторые ссылки, тоже наш проект.</p><p>Материалы справочные. Названия пунктов меню зависят от версии системы и устройства.</p></footer>
+</body>
+</html>
